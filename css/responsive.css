@@ -1,0 +1,467 @@
+/* ==========================================
+   COMPLETE RESPONSIVE MEDIA QUERIES SYSTEM
+   Fully optimized for:
+   - Large Desktop: 1440px+
+   - Desktop: 1024px – 1439px
+   - Tablet Landscape: 768px – 1023px
+   - Tablet Portrait: 600px – 767px
+   - Mobile: 320px – 599px
+   - Small Mobile: 320px – 375px
+   ========================================== */
+
+/* Prevent horizontal scroll globally */
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* ==========================================
+   1. LARGE DESKTOP (1440px+)
+   ========================================== */
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1320px;
+  }
+  
+  .hero-section {
+    padding-top: 5rem;
+    padding-bottom: 6rem;
+  }
+
+  .hero-name {
+    font-size: 4rem;
+  }
+
+  .color-cards-grid,
+  .bmw-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ==========================================
+   2. DESKTOP & LAPTOP (1024px – 1439px)
+   ========================================== */
+@media (min-width: 1024px) and (max-width: 1439px) {
+  .hero-grid {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 2.5rem;
+  }
+
+  .about-grid {
+    grid-template-columns: 300px 1fr;
+    gap: 2rem;
+  }
+
+  .color-cards-grid,
+  .bmw-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+  }
+
+  .tubes-rack-grid {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+  }
+}
+
+/* ==========================================
+   3. TABLET LANDSCAPE (768px – 1023px)
+   ========================================== */
+@media (max-width: 1023px) {
+  .section {
+    padding: 4rem 0;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  
+  .hero-visual-wrapper {
+    order: -1;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+  
+  .hero-graphic-card {
+    max-width: 100%;
+  }
+
+  .hero-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-tags {
+    justify-content: center;
+  }
+
+  .hero-status-pill {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-quote-card {
+    text-align: left;
+  }
+  
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 1.75rem;
+  }
+  
+  .about-card-visual {
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  .about-img-frame {
+    max-width: 240px;
+  }
+  
+  .color-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  .bmw-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+  
+  .profile-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .tubes-rack-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .strengths-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .opportunities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+/* ==========================================
+   4. TABLET PORTRAIT & MOBILE (600px – 767px)
+   ========================================== */
+@media (max-width: 767px) {
+  .compliance-top-bar {
+    padding: 0.35rem 0;
+  }
+
+  .compliance-inner {
+    justify-content: center;
+    text-align: center;
+    gap: 0.35rem 0.85rem;
+  }
+
+  .mobile-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.35rem;
+    height: 2.35rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-light);
+    background: var(--bg-card);
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 6.25rem;
+    left: 0;
+    right: 0;
+    background: var(--bg-card);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.5rem 1.75rem;
+    gap: 1.15rem;
+    border-bottom: 1px solid var(--border-light);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-160%);
+    opacity: 0;
+    visibility: hidden;
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 999;
+  }
+
+  .nav-menu.active {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  .nav-link {
+    width: 100%;
+    font-size: 1rem;
+    padding: 0.4rem 0;
+  }
+
+  .timeline-container {
+    padding-left: 1.5rem;
+  }
+
+  .timeline-container::before {
+    left: 0.5rem;
+  }
+
+  .timeline-marker {
+    left: -1.5rem;
+  }
+
+  .timeline-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+  
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .about-highlights {
+    grid-template-columns: 1fr;
+  }
+  
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tubes-rack-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .strengths-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .opportunities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .floating-badge.badge-top {
+    left: 0.25rem;
+    top: 0.5rem;
+  }
+  
+  .floating-badge.badge-bottom {
+    right: 0.25rem;
+    bottom: 0.5rem;
+  }
+  
+  .footer-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+  
+  .footer-bottom {
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: flex-start;
+  }
+
+  .certificate-preview-card {
+    padding: 1.5rem;
+  }
+
+  .cert-seal {
+    position: relative;
+    top: 0;
+    right: 0;
+    margin-bottom: 1rem;
+  }
+}
+
+/* ==========================================
+   5. MOBILE (320px – 599px)
+   ========================================== */
+@media (max-width: 599px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .section {
+    padding: 3rem 0;
+  }
+
+  .hero-name {
+    font-size: clamp(2rem, 8vw, 2.75rem);
+  }
+  
+  .hero-subtitle {
+    font-size: 1.15rem;
+  }
+
+  .hero-status-pill {
+    font-size: 0.75rem;
+    padding: 0.35rem 0.85rem;
+    text-align: center;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-counters-bar {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+    text-align: center;
+  }
+
+  .counter-number {
+    font-size: 1.35rem;
+  }
+
+  .counter-label {
+    font-size: 0.725rem;
+  }
+
+  .color-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bmw-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .color-intro-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.25rem;
+  }
+
+  .bmw-waste-section,
+  .lab-tube-explorer,
+  .sop-tabs-container,
+  .contact-form-card {
+    padding: 1.25rem;
+  }
+
+  .tube-detail-modal-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .sop-steps-list {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-overlay {
+    padding: 0.75rem;
+  }
+
+  .modal-container {
+    max-height: 94vh;
+  }
+
+  .modal-header {
+    padding: 1rem 1.25rem;
+  }
+
+  .modal-body {
+    padding: 1rem;
+  }
+
+  .resume-doc {
+    padding: 1.25rem;
+  }
+
+  .resume-name {
+    font-size: 1.65rem;
+  }
+
+  .resume-contact-line {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+}
+
+/* ==========================================
+   6. SMALL MOBILE (320px – 375px)
+   ========================================== */
+@media (max-width: 375px) {
+  .brand-logo {
+    font-size: 1.05rem;
+  }
+
+  .brand-title-badge {
+    display: none;
+  }
+
+  .tubes-rack-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-counters-bar {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .counter-item {
+    align-items: center;
+  }
+
+  .floating-badge {
+    position: relative;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    margin: 0.5rem auto;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .timeline-container {
+    padding-left: 1.25rem;
+  }
+
+  .timeline-content-card {
+    padding: 1.25rem 1rem;
+  }
+
+  .skill-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .contact-info-card {
+    padding: 1rem;
+    gap: 0.85rem;
+  }
+
+  .contact-info-icon {
+    width: 2.6rem;
+    height: 2.6rem;
+    min-width: 2.6rem;
+    font-size: 1.1rem;
+  }
+
+  .contact-info-value {
+    font-size: 0.95rem;
+    word-break: break-all;
+  }
+}

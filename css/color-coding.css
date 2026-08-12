@@ -1,0 +1,310 @@
+/* ==========================================
+   HEALTHCARE COLOR-CODING & BMW WASTE SYSTEM
+   ========================================== */
+
+.color-coding-section {
+  background: var(--bg-subtle);
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+  position: relative;
+}
+
+.color-intro-banner {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem 2rem;
+  margin-bottom: 2.5rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.color-banner-icon {
+  width: 3.5rem;
+  height: 3.5rem;
+  min-width: 3.5rem;
+  border-radius: var(--radius-md);
+  background: var(--med-blue-bg);
+  color: var(--med-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  border: 1px solid var(--med-blue-border);
+}
+
+.color-banner-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  margin-bottom: 0.25rem;
+}
+
+.color-banner-desc {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+/* Color Coding Cards Grid */
+.color-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.color-code-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem 1.5rem;
+  border: 1.5px solid var(--border-light);
+  transition: all var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.color-code-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+}
+
+.color-code-card.card-blue::before { background-color: var(--med-blue); }
+.color-code-card.card-green::before { background-color: var(--med-green); }
+.color-code-card.card-red::before { background-color: var(--med-red); }
+.color-code-card.card-yellow::before { background-color: var(--med-yellow); }
+
+.color-code-card.card-blue:hover {
+  border-color: var(--med-blue-border);
+  box-shadow: 0 8px 24px var(--med-blue-glow);
+  transform: translateY(-4px);
+}
+
+.color-code-card.card-green:hover {
+  border-color: var(--med-green-border);
+  box-shadow: 0 8px 24px var(--med-green-glow);
+  transform: translateY(-4px);
+}
+
+.color-code-card.card-red:hover {
+  border-color: var(--med-red-border);
+  box-shadow: 0 8px 24px var(--med-red-glow);
+  transform: translateY(-4px);
+}
+
+.color-code-card.card-yellow:hover {
+  border-color: var(--med-yellow-border);
+  box-shadow: 0 8px 24px var(--med-yellow-glow);
+  transform: translateY(-4px);
+}
+
+.color-header-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.color-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-full);
+}
+
+.color-badge.blue { background: var(--med-blue-bg); color: var(--med-blue); border: 1px solid var(--med-blue-border); }
+.color-badge.green { background: var(--med-green-bg); color: var(--med-green); border: 1px solid var(--med-green-border); }
+.color-badge.red { background: var(--med-red-bg); color: var(--med-red); border: 1px solid var(--med-red-border); }
+.color-badge.yellow { background: var(--med-yellow-bg); color: var(--med-yellow); border: 1px solid var(--med-yellow-border); }
+
+.color-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+}
+
+.color-desc {
+  font-size: 0.925rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+  flex-grow: 1;
+}
+
+.color-list {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--border-light);
+  list-style: none;
+  font-size: 0.85rem;
+  color: var(--text-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.color-list li::before {
+  content: '•';
+  font-weight: bold;
+  margin-right: 0.35rem;
+}
+
+/* Bio-Medical Waste (BMW) Guidelines Grid */
+.bmw-waste-section {
+  margin-top: 3.5rem;
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-md);
+}
+
+.bmw-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.bmw-bin-card {
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  border: 1.5px solid var(--border-light);
+  background: var(--bg-body);
+}
+
+.bmw-bin-card.yellow { border-top: 5px solid var(--med-yellow); }
+.bmw-bin-card.red { border-top: 5px solid var(--med-red); }
+.bmw-bin-card.white { border-top: 5px solid var(--text-subtle); }
+.bmw-bin-card.blue { border-top: 5px solid var(--med-blue); }
+
+.bmw-bin-title {
+  font-size: 0.95rem;
+  font-weight: 800;
+  margin-bottom: 0.4rem;
+}
+
+.bmw-bin-desc {
+  font-size: 0.825rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* Interactive Specimen Tube Explorer */
+.lab-tube-explorer {
+  margin-top: 3.5rem;
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-md);
+}
+
+.tube-explorer-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.tube-explorer-title {
+  font-size: 1.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.tube-explorer-subtitle {
+  font-size: 0.925rem;
+  color: var(--text-subtle);
+}
+
+.tubes-rack-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.25rem;
+}
+
+.tube-interactive-item {
+  background: var(--bg-subtle);
+  border: 1.5px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.tube-interactive-item:hover,
+.tube-interactive-item.active {
+  background: var(--bg-card);
+  border-color: var(--med-blue);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
+}
+
+.tube-graphic-wrapper {
+  height: 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.tube-cap {
+  width: 22px;
+  height: 18px;
+  border-radius: 4px 4px 2px 2px;
+  margin: 0 auto;
+}
+
+.tube-body {
+  width: 18px;
+  height: 55px;
+  border: 1.5px solid #94A3B8;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.tube-fluid {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 60%;
+  background: rgba(220, 38, 38, 0.75);
+}
+
+.tube-name {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.tube-additive {
+  font-size: 0.75rem;
+  color: var(--text-subtle);
+  margin-top: 0.15rem;
+}
+
+.tube-detail-modal-box {
+  margin-top: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--med-blue-bg);
+  border: 1px solid var(--med-blue-border);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
